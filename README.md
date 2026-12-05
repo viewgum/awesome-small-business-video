@@ -97,7 +97,7 @@ ViewGum, which keeps this list, wrote these guides for small businesses. They ar
 - [business-video-skills](https://github.com/viewgum/business-video-skills) - Short video plans for twelve kinds of small business, with ad and claim rules by industry and their sources.
 - [short-form-video-specs](https://github.com/viewgum/short-form-video-specs) - Safe zones in pixels, length and caption limits for TikTok, Shorts and Reels, with sources.
 - [awesome-short-form-video](https://github.com/viewgum/awesome-short-form-video) - Open tools for making vertical video with code, the command line or agents.
-- [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business) - Short video ideas for 81 kinds of small business as CSV and JSON, each linked to its source page.
+- [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business) - Short video ideas for small businesses by kind as CSV and JSON, each linked to its source page.
 - [safe-zones-extension](https://github.com/viewgum/safe-zones-extension) - Browser extension that shades what TikTok, Reels, Shorts and Facebook Reels cover on a vertical video on any page.
 
 ## Contributing

@@ -14,5 +14,5 @@
 ## Related
 
 - [business-video-skills](https://github.com/viewgum/business-video-skills): short video plans and ad and claim rules by industry
-- [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): short video ideas for 81 kinds of small business, CSV and JSON
+- [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): short video ideas for small businesses by kind, CSV and JSON
 - [ViewGum for small businesses](https://viewgum.com/for): short videos made for a business
