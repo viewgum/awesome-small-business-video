@@ -4,8 +4,9 @@
 > Facebook Reels: each app's help for businesses, music a business may use (TikTok Commercial Music Library, YouTube Audio
 > Library, Creative Commons libraries), the rules for ads, endorsements, fake reviews and AI labels (FTC, TikTok, YouTube, UK
 > ASA), and free editing apps and footage (with CapCut's and Coverr's terms for commercial use). Each entry is the publisher's own page, with a quote
-> and the day it was read in sources.json. Also 32 guides by the maintainer, ViewGum, on posting, scripts, video ads, ad rules and
-> license numbers, reviews, bookings, slow days, gift cards, events, launches and price increases. CC BY 4.0, except the quotes,
+> and the day it was read in sources.json. Also 58 guides by the maintainer, ViewGum, on posting, scripts, video ads, ad rules and
+> license numbers, reviews, bookings, slow days, gift cards, events, launches, pricing, quotes, invoices, memberships,
+> upsells, competitors and keeping customers. CC BY 4.0, except the quotes,
 > which belong to their publishers.
 
 - [README](https://github.com/viewgum/awesome-small-business-video/blob/main/README.md): the list
@@ -15,4 +16,5 @@
 
 - [business-video-skills](https://github.com/viewgum/business-video-skills): short video plans and ad and claim rules by industry
 - [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): short video ideas for small businesses by kind, CSV and JSON
+- [small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts): fill-in 30-second short video scripts by type of local business, with a checker
 - [ViewGum for small businesses](https://viewgum.com/for): short videos made for a business
