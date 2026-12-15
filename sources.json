@@ -133,6 +133,18 @@
       ]
     },
     {
+      "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "publisher": "CancelYourSaaS",
+      "read": "2026-12-15",
+      "quote": "hookcut-mcp is an MCP server that turns long videos (podcasts, interviews, talks, streams, product demos) into captioned, branded vertical clips. Claude reads the transcript and chooses the moments."
+    },
+    {
+      "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "publisher": "CancelYourSaaS",
+      "read": "2026-12-15",
+      "quote": "An MCP server that makes TikTok and Instagram photo slideshows (carousels). Your AI agent writes the slides and picks the photos."
+    },
+    {
       "url": "https://github.com/viewgum/business-video-skills",
       "publisher": "ViewGum",
       "read": "2026-11-23"

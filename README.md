@@ -50,6 +50,8 @@ a business may do.
 - [CapCut Terms of Service](https://www.capcut.com/clause/terms-of-service) - CapCut's terms, which say commercial use of its templates, clips, fonts and effects depends on the product and its Materials License Agreement, and that no rights to its music are licensed except as stated.
 - [Kdenlive](https://kdenlive.org/) - Free and open source video editor.
 - [Shotcut](https://shotcut.org/) - Free, open source video editor for Windows, Mac and Linux.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - An MCP server that turns long videos into captioned, branded vertical clips, with your AI picking the moments.
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) - An MCP server that makes TikTok and Instagram photo slideshows (carousels), with your AI writing the slides.
 
 ## Free footage
 
