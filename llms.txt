@@ -17,5 +17,5 @@
 - [business-video-skills](https://github.com/viewgum/business-video-skills): short video plans and ad and claim rules by industry
 - [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business): short video ideas for small businesses by kind, CSV and JSON
 - [small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts): fill-in 30-second short video scripts by type of local business, with a checker
-- [small-business-video-templates](https://github.com/viewgum/small-business-video-templates): vertical video templates for specials, hiring, holiday hours, before and after, reviews and price lists
+- [small-business-video-templates](https://github.com/viewgum/small-business-video-templates): free vertical video templates for holiday hours, now hiring and price lists
 - [ViewGum for small businesses](https://viewgum.com/for): short videos made for a business
