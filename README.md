@@ -50,6 +50,7 @@ a business may do.
 - [CapCut Terms of Service](https://www.capcut.com/clause/terms-of-service) - CapCut's terms, which say commercial use of its templates, clips, fonts and effects depends on the product and its Materials License Agreement, and that no rights to its music are licensed except as stated.
 - [Kdenlive](https://kdenlive.org/) - Free and open source video editor.
 - [Shotcut](https://shotcut.org/) - Free, open source video editor for Windows, Mac and Linux.
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - MIT-licensed editor for trimming footage, reframing to 9:16 and adding subtitles locally with a coding agent.
 
 ## Free footage
 
