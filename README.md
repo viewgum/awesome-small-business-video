@@ -141,6 +141,7 @@ ViewGum, which keeps this list, wrote these guides for small businesses. They ar
 - [awesome-short-form-video](https://github.com/viewgum/awesome-short-form-video) - Open tools for making vertical video with code, the command line or agents.
 - [short-video-ideas-by-business](https://github.com/viewgum/short-video-ideas-by-business) - Short video ideas for small businesses by kind as CSV and JSON, each linked to its source page.
 - [small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts) - Fill-in 30-second short video scripts for twelve kinds of local business, with a checker for the claim words each trade should back up or cut.
+- [small-business-video-templates](https://github.com/viewgum/small-business-video-templates) - Vertical video templates for a daily special, a job opening, holiday hours, before and after photos, a customer review and a price list, filled in by an agent or by hand and rendered on your own computer.
 - [safe-zones-extension](https://github.com/viewgum/safe-zones-extension) - Browser extension that shades what TikTok, Reels, Shorts and Facebook Reels cover on a vertical video on any page.
 
 ## Contributing
